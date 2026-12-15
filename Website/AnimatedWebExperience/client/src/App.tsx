@@ -11,6 +11,7 @@ import Skills from "@/pages/skills";
 import Experience from "@/pages/experience";
 import Contact from "@/pages/contact";
 import NotFound from "@/pages/not-found";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 function Router() {
   return (
@@ -33,6 +34,7 @@ function App() {
         <TooltipProvider>
           <Toaster />
           <Router />
+          <SpeedInsights />
         </TooltipProvider>
       </ThemeProvider>
     </QueryClientProvider>
